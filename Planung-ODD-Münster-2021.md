@@ -1,4 +1,4 @@
-Datum: Samstag, 06. März 2021
+## ODD 2021 Datum: Samstag, 06. März 2021
 
 Interesse, beim ODD mitzumachen:
 * Code For Münster
@@ -43,4 +43,22 @@ TODO:
 * [ ] TT fragt André
 * [x] TT klärt ob wir auch das Datenethik-Thema machen wollen (=> nein ,das würde besser passen wenn wir einen Münster-only ODD machen)
 * [ ] Session-Inhalte für Münster-Session überlegen
+
+## Münster Session - Inhalte
+
+Storyline-Idee: CodeForMünster Projkte vorstellen (=anreissen) und dann auf die Probleme eingehen: AB-Street => was muss dafür passieren, Digitransit => Probleme mit dem Server, Meinestadttransparent => OParl fehlt, etc..) 
+Das sollte man auch als Blogpost veröffentlichen! Das sind wichtige Hintergrundinfos.
+
+CodeForMünster-Projekte aus dem letzten Jahr 2020:
+* ADFC-Treffen & Austausch
+* Corona-Zahlen-Darstellung
+* Neuer Twitter-Bot für Open Data Münster
+* Münsterhack: neues Projekt "Münster was geht?"
+* Münsterhack: neues Projekt "Münster zählt"
+* Münster.jetzt Projekt am Zukunftsbahnhof
+* Meine-Stadt-Transparent-Instanz
+* Update zu Klimawatch => X neue Städte dazugekommen
+* Update zu Leezenflow
+* A/B-Street für Münster 
+* Digitransit 
 
