@@ -1,5 +1,8 @@
 ## Münster Session - Inhalte
 
+Präsentation könnte man mit remark js machen, das ist eine 1-file-lösung in der man markdown verwenden kann: 
+https://github.com/githubtraining/slideshow-on-pages/blob/master/index.html
+
 Storyline-Idee: CodeForMünster Projkte vorstellen (=anreissen) und dann auf die Probleme eingehen: AB-Street => was muss dafür passieren, Digitransit => Probleme mit dem Server, Meinestadttransparent => OParl fehlt, etc..) 
 Das sollte man auch als Blogpost veröffentlichen! Das sind wichtige Hintergrundinfos.
 
